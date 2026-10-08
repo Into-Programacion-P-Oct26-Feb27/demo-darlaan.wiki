@@ -7,4 +7,4 @@ Bachillerato General Unificado
 ## Colegio:
 "San Gerardo"
 ## Edad:
-17 años 
+17 Años 
