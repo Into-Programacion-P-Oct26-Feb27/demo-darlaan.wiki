@@ -138,6 +138,25 @@ Aunque es un lenguaje versátil, su ecosistema gira en gran medida en torno a su
 <img width="672" height="378" alt="image" src="https://github.com/user-attachments/assets/b2568ae7-749d-4528-90dd-e0948320f484" />
  |
 
+## Preguntas finales
+
+Responda con sus propias palabras:
+
+1. ¿Cuál es el lenguaje más antiguo de los investigados?
+
+El más antiguo es FORTAN,ya que se presentó en 1957 y se usó para realizar cálculos. 
+
+2. ¿Cuál es el lenguaje más reciente?
+
+Los lenguajes más recientes son PHP y Java,ya que fueron lanzados en 1995.
+
+3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+
+Debido a la confianza puesta en este tipo de lenguajes usados en bancos, sistemas financieros, investigaciones, cálculos, etc. 
+
+4. ¿Cómo comprobó que la información encontrada era confiable?
+
+Verificando si las fuentes eran de Universidades, enciclopedias y comparando con otras fuentes de confianza, evitando sitios como wikipedia o sitios de acceso global.
 
 ## Fuentes de información
 
@@ -162,22 +181,3 @@ Bibliografia de fortran:Fortran-lang.org:  https://fortran-lang.org/#
 Bibliografia de pascal: Universitat Politecinca de Valencia: https://museo.inf.upv.es/es/pascal/
  Bibliografia de cobol: Encyclopaedia Britannica: https://www.britannica.com/technology/COBOL
 Bibliografia de cobol: Universitat Politecinca de Valencia: https://museo.inf.upv.es/cobol/
-## Preguntas finales
-
-Responda con sus propias palabras:
-
-1. ¿Cuál es el lenguaje más antiguo de los investigados?
-
-El más antiguo es FORTAN,ya que se presentó en 1957 y se usó para realizar cálculos. 
-
-2. ¿Cuál es el lenguaje más reciente?
-
-Los lenguajes más recientes son PHP y Java,ya que fueron lanzados en 1995.
-
-3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
-
-Debido a la confianza puesta en este tipo de lenguajes usados en bancos, sistemas financieros, investigaciones, cálculos, etc. 
-
-4. ¿Cómo comprobó que la información encontrada era confiable?
-
-Verificando si las fuentes eran de Universidades, enciclopedias y comparando con otras fuentes de confianza, evitando sitios como wikipedia o sitios de acceso global.
